@@ -1,0 +1,43 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Secrets and API credentials
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+token.pickle
+*.pem
+*.key
+
+# Private email data
+*.eml
+*.msg
+*.mbox
+data/
+private/
+reports/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
